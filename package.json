@@ -1,0 +1,18 @@
+{
+  "name": "bajaj-qualifier-apis",
+  "version": "1.0.0",
+  "description": "REST APIs for Bajaj Qualifier",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

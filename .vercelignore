@@ -1,0 +1,9 @@
+node_modules
+.env
+.env.local
+test-models.js
+test_all.js
+list-models.js
+.git
+.gitignore
+README.md
